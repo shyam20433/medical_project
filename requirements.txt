@@ -1,0 +1,12 @@
+
+Flask==3.1.0
+pytesseract==0.3.13
+Pillow==10.4.0
+spacy==3.8.7
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+bing-image-downloader==1.1.2
+cohere==4.37
+easyocr==1.7.1
+opencv-python==4.8.1.78
+numpy==1.26.4
+pandas==2.2.3

@@ -1,0 +1,2 @@
+Patient_ID,Full_Name,Date_of_Birth,Age,Gender,Blood_Type,Phone,Email,Address,City,State,Zip_Code,Emergency_Contact_Name,Emergency_Contact_Phone,Emergency_Contact_Relation,Allergies,Chronic_Conditions,Current_Medications,Insurance_Provider,Insurance_Policy_Number,Doctor_Name,Doctor_Phone,Registration_Date,Last_Visit,Notes
+PAT-F846C0F6,shyamsundar,,,,,,,,,,,,,,,,vicks action,,,,,2025-10-07 10:22:58,2025-10-07 10:22:58,Auto-created from medication history
